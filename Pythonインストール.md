@@ -17,6 +17,21 @@
 
 ![image](https://user-images.githubusercontent.com/13672783/173831004-8815f125-ad23-4fdd-9060-a166f2bd58a7.png)
 
+## python38.dllのコピー
+
+`python38.dll`をアプリのフォルダにコピーする必要があります。  
+`python38.dll`はこのディレクトリにあります。
+
+```
+C:\Users\[User Name]\AppData\Local\Programs\Python\Python38\python38.dll
+```
+
+これを、以下のディレクトリにコピーしてください。
+
+```
+C:\Users\[User Name]\AppData\Local\KMYsofts\KMYKeiba\App
+```
+
 ## 関連パッケージのインストール
 
 コマンドプロンプトを開き、以下の４つのパッケージをインストールします。  
