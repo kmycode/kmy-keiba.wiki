@@ -4,7 +4,8 @@
 
 ## Python 3.8のインストール
 
-簡易的DLの実行には、Pythonの3.7または3.8が必要です。[公式サイト](https://www.python.org/downloads/)からは最新バージョンがダウンロード可能ですが、スルーして「Downloads」→「Windows」を選択します。
+簡易的DLの実行には、Pythonの3.7または3.8が必要です。[公式サイト](https://www.python.org/downloads/)からは最新バージョンがダウンロード可能ですが、スルーして「Downloads」→「Windows」を選択します。  
+なおすでに別のバージョンのPythonをインストールしている場合は、インターネットの記事など検索・参照したりして、3.8と共存できる方法を各自調べてください。
 
 ![image](https://user-images.githubusercontent.com/13672783/174044534-29654e3a-2c8f-4d78-81ec-9b6440e55c4f.png)
 
@@ -13,7 +14,11 @@
 ![image](https://user-images.githubusercontent.com/13672783/174044636-7ddbcbdc-974c-4085-8a17-0574510c9639.png)
 
 画像の場合、リストの最後にある「Windows installer (64-bit)」を選択してください。  
-ダウンロードしたインストーラを起動すると以下の画面があらわれますが、「Add Python 3.8 to PATH」にチェックを入れてください。入れないと`pip`が使えません。
+ダウンロードしたインストーラを起動すると以下の画面があらわれますが、「Add Python 3.8 to PATH」にチェックを入れてください。入れないと`pip`が使えません。ただし他のバージョンと共存する場合は、チェックを入れるのがむしろ邪魔な場合もあり、そのときは各自で以下のディレクトリをカレントディレクトリにしたコマンドプロンプトを開き、`pip`していただくことになります。
+
+```
+C:\Users\[User Name]\AppData\Local\Programs\Python\Python38\Scripts
+```
 
 ![image](https://user-images.githubusercontent.com/13672783/173831004-8815f125-ad23-4fdd-9060-a166f2bd58a7.png)
 
