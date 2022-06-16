@@ -1,6 +1,26 @@
 ！この記事は未完成の機能に関するものです。リリースには含まれていませんので、本アプリのソースコードを利用する開発者以外は実行しないでください
 
+本アプリでは、v2.0.0よりKerasと連携したディープラーニング（以降DL）を簡易的に利用できます。
+
+## Python 3.8のインストール
+
+簡易的DLの実行には、Pythonの3.7または3.8が必要です。[公式サイト](https://www.python.org/downloads/)からは最新バージョンがダウンロード可能ですが、スルーして「Downloads」→「Windows」を選択します。
+
+![image](https://user-images.githubusercontent.com/13672783/174044534-29654e3a-2c8f-4d78-81ec-9b6440e55c4f.png)
+
+大量のリストが表示されますが、検索機能など使って検索して「3.8」で始まるバージョンを探します。
+
+![image](https://user-images.githubusercontent.com/13672783/174044636-7ddbcbdc-974c-4085-8a17-0574510c9639.png)
+
+画像の場合、リストの最後にある「Windows installer (64-bit)」を選択してください。  
+ダウンロードしたインストーラを起動すると以下の画面があらわれますが、「Add Python 3.8 to PATH」にチェックを入れてください。入れないと`pip`が使えません。
+
 ![image](https://user-images.githubusercontent.com/13672783/173831004-8815f125-ad23-4fdd-9060-a166f2bd58a7.png)
+
+## 関連パッケージのインストール
+
+コマンドプロンプトを開き、以下の４つのパッケージをインストールします。  
+上２つは必須です。`keras-rectified-adam`は`radam`を利用する場合、`sklearn`は決定木出力機能を利用する場合にインストールしてください。
 
 ```
 pip install keras
@@ -9,10 +29,16 @@ pip install keras-rectified-adam
 pip install sklearn
 ```
 
-GPUを使う場合　Ver.11
-https://developer.nvidia.com/cuda-toolkit
+## DLでGPUを使うための設定（任意）
 
-https://developer.nvidia.com/cudnn  
-ダウンロードまでが面倒。バージョンは「11.x」を選ぶこと
+そのままですと、DLにはCPUが使われます。GPUを使いたい場合は、以下よりランタイムのダウンロードが必要です。バージョンは11を選択してください。  
+`cuda`と`cudnn`の両方が必要です。`cudnn`はダウンロードにたどり着くまでが大変ですが（ユーザー登録と英語のアンケート回答が必要）ネットの記事見たりして頑張ってください。また`cudnn`では自己解凍形式（インストーラ）はダウンロードできないので、代わりにZIPをダウンロードして、`cuda`のインストール先（`Program Files/NVIDIA GPU Computing Toolkit/CUDA/v11.7`に上書きしてください。
+
+https://developer.nvidia.com/cuda-toolkit  
+https://developer.nvidia.com/cudnn
+
+## 決定木（dotファイル）を可視化するWebツール
+
+このサイトの左側のエディタにdotファイルの中身を貼り付ければ、決定木が見られます。
 
 http://viz-js.com/
