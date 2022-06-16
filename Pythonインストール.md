@@ -80,3 +80,10 @@ C:\Users\[User Name]\AppData\Local\KMYsofts\KMYKeiba\script\mlconfigure.js
 ```
 C:\Users\[User Name]\AppData\Local\KMYsofts\KMYKeiba\script\index_sample_ml.js
 ```
+
+## 大体の流れ
+
+1. スクリプト一括実行によりトレーニング（トレーニングは一括実行でないとできません）
+1. 個別レース画面でスクリプト実行して予測
+
+１つのスクリプトをトレーニングと予測の２用途に使い回せるよう設計しています。（サンプルプログラムでは一括実行時にトレーニングを行うことが前提になっていますが、一括実行時に予測するプログラムを組むこともできます）
