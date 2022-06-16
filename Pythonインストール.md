@@ -62,3 +62,13 @@ https://developer.nvidia.com/cudnn
 このサイトの左側のエディタにdotファイルの中身を貼り付ければ、決定木が見られます。
 
 http://viz-js.com/
+
+## モデル設定を行うスクリプトファイル
+
+学習、予測にはモデルの設定が必要です。以下の場所にファイルを作成します。
+
+```
+C:\Users\[User Name]\AppData\Local\KMYsofts\KMYKeiba\script\mlconfigure.js
+```
+
+ここにモデルの設定を記述します。サンプルは同じディレクトリにある`mlconfigure_sample.js`にありますので、参考にしてください。
