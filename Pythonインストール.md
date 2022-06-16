@@ -5,7 +5,7 @@
 ```
 pip install keras
 pip install tensorflow
-pip install keras_radam
+pip install keras-rectified-adam
 ```
 
 GPUを使う場合　Ver.11
