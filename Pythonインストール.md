@@ -9,5 +9,7 @@ pip install keras_radam
 ```
 
 GPUを使う場合　Ver.11
-https://developer.nvidia.com/cuda-toolkit  
-https://developer.nvidia.com/cudnn
+https://developer.nvidia.com/cuda-toolkit
+
+https://developer.nvidia.com/cudnn  
+ダウンロードまでが面倒。バージョンは「11.x」を選ぶこと
