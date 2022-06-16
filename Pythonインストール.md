@@ -74,3 +74,11 @@ C:\Users\[User Name]\AppData\Local\KMYsofts\KMYKeiba\script\mlconfigure.js
 ```
 
 ここにモデルの設定を記述します。サンプルは同じディレクトリにある`mlconfigure_sample.js`にありますので、参考にしてください。
+
+## 機械学習のサンプル
+
+サンプルファイルが以下にあります。
+
+```
+C:\Users\[User Name]\AppData\Local\KMYsofts\KMYKeiba\script\index_sample_ml.js
+```
