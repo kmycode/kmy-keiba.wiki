@@ -6,6 +6,7 @@
 pip install keras
 pip install tensorflow
 pip install keras-rectified-adam
+pip install sklearn
 ```
 
 GPUを使う場合　Ver.11
@@ -13,3 +14,5 @@ https://developer.nvidia.com/cuda-toolkit
 
 https://developer.nvidia.com/cudnn  
 ダウンロードまでが面倒。バージョンは「11.x」を選ぶこと
+
+http://viz-js.com/
