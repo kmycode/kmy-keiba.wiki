@@ -87,3 +87,20 @@ C:\Users\[User Name]\AppData\Local\KMYsofts\KMYKeiba\script\index_sample_ml.js
 1. 個別レース画面でスクリプト実行して予測
 
 １つのスクリプトをトレーニングと予測の２用途に使い回せるよう設計しています。（サンプルプログラムでは一括実行時にトレーニングを行うことが前提になっていますが、一括実行時に予測するプログラムを組むこともできます）
+
+## FAQ
+
+### 機械学習トレーニングしたのに予測ができない
+トレーニングでエラーが発生している可能性があります。トレーニングした直後に以下のコマンドを実行して、エラーメッセージを確認してください。
+```
+C:\Users\[User Name]\AppData\Local\KMYsofts\KMYKeiba\App\KmyKeiba.ML.exe training
+```
+または、以下のファイルにエラーメッセージが出力されている場合がありますので、確認してください。
+```
+C:\Users\[User Name]\AppData\Local\KMYsofts\KMYKeiba\ml\error.txt
+```
+
+### 機械学習データファイルの場所
+```
+C:\Users\[User Name]\AppData\Local\KMYsofts\KMYKeiba\ml\error.txt
+```
