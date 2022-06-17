@@ -102,5 +102,5 @@ C:\Users\[User Name]\AppData\Local\KMYsofts\KMYKeiba\ml\error.txt
 
 ### 機械学習データファイルの場所
 ```
-C:\Users\[User Name]\AppData\Local\KMYsofts\KMYKeiba\ml\error.txt
+C:\Users\[User Name]\AppData\Local\KMYsofts\KMYKeiba\ml
 ```
