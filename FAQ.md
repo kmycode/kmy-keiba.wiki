@@ -119,7 +119,7 @@ JV-Link、UmaConnでは競馬データのダウンロード方法は２つあり
 ### 機械学習トレーニングしたのに予測ができない
 トレーニングでエラーが発生している可能性があります。トレーニングした直後に以下のコマンドを実行して、エラーメッセージを確認してください。
 ```
-C:\Users\[User Name]\AppData\Local\KMYsofts\KMYKeiba\App\KmyKeiba.ML.exe training
+C:\Users\[User Name]\AppData\Local\KMYsofts\KMYKeiba\App\KmyKeiba.ML.exe training プロファイル名
 ```
 または、以下のファイルにエラーメッセージが出力されている場合がありますので、確認してください。
 ```
