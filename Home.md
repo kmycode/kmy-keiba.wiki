@@ -2,7 +2,7 @@
 
 <img src="https://user-images.githubusercontent.com/13672783/175044697-736d3f4a-a354-40d0-be9b-60dbeee4c537.png" width="400"/>
 
-- [[KMY競馬について]]
+- [[KMY競馬の特徴]]
 - [[スクリーンショット]]
 
 ## 説明書
